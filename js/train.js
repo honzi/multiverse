@@ -29,7 +29,7 @@ globalThis.level_json = JSON.parse(`
         {
           "id": "ground",
           "collision": false,
-          "texture": "lavaleaf.png,.0666",
+          "texture": "lavaleaf.png,-.0666",
           "texture_x": 2,
           "vertex_colors": [0, 0.5, 0, 1],
           "vertices": [
