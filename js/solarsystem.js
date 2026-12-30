@@ -19,9 +19,7 @@ globalThis.level_json = JSON.parse(`
       "type": "webgl_primitive_stars",
       "properties": {
         "prefix": "stars",
-        "groups": ["skybox"],
-        "radius": 200,
-        "stars": 999
+        "groups": ["skybox"]
       }
     },
     {

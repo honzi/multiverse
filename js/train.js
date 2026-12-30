@@ -108,9 +108,7 @@ globalThis.level_json = JSON.parse(`
       "properties": {
         "prefix": "stars",
         "groups": ["skybox"],
-        "height_limit": 0.49,
-        "range": 150,
-        "stars": 1000
+        "height_limit": 0.49
       }
     },
     {
